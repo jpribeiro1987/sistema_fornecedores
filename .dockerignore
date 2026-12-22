@@ -1,0 +1,27 @@
+# Ambiente virtual e caches Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Dados locais persistentes (devem ficar em volumes, não na imagem)
+hsa_fornecedores.db
+hsa_fornecedores.db-shm
+hsa_fornecedores.db-wal
+uploads/
+backups/
+data/
+
+# Testes, arquivos de desenvolvimento e controle de versão
+tests/
+.git/
+.gitignore
+.env
+.vscode/
+.idea/
+package-lock.json
+node_modules/
+*.log
+*.bat

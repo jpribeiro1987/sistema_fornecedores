@@ -1,0 +1,23 @@
+services:
+  hsa-fornecedores:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: hsa-fornecedores:latest
+    container_name: hsa-fornecedores
+    restart: unless-stopped
+    ports:
+      - "8800:8800"
+    environment:
+      TZ: America/Sao_Paulo
+      HSA_BASE_URL: ${HSA_BASE_URL:-http://localhost:8800}
+      HSA_DB_PATH: /data/hsa_fornecedores.db
+      HSA_UPLOADS_DIR: /data/uploads
+      HSA_BACKUPS_DIR: /data/backups
+      HSA_PORTS: "8800"
+    volumes:
+      - hsa_data:/data
+
+volumes:
+  hsa_data:
+    name: hsa_fornecedores_data

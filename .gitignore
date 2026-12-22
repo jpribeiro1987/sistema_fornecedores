@@ -1,0 +1,24 @@
+# Ambiente virtual e caches Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Dados locais persistentes (banco SQLite, uploads e backups)
+hsa_fornecedores.db
+hsa_fornecedores.db-shm
+hsa_fornecedores.db-wal
+uploads/
+backups/
+data/
+
+# Ambiente, logs e editores
+.env
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+package-lock.json
